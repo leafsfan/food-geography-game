@@ -13,13 +13,22 @@
     <title>Food game</title>
     <style id="expo-reset">
       html, body { height: 100%; }
+      /* Stops quick double taps from zooming the page. */
+      html { touch-action: manipulation; }
       body { margin: 0; overflow: hidden; -webkit-text-size-adjust: 100%; }
       #root { display: flex; height: 100%; flex: 1; }
+      /* A long press on a button must not select its words or open the phone's menu. */
+      [role="button"], [role="button"] *, [role="radio"], [role="radio"] * {
+        -webkit-touch-callout: none;
+        -webkit-user-select: none !important;
+        user-select: none !important;
+        -webkit-tap-highlight-color: transparent;
+      }
     </style>
   <link rel="icon" href="/food-geography-game/favicon.ico"/></head>
   <body>
     <noscript>This game needs JavaScript to run.</noscript>
     <div id="root"></div>
-  <script src="/food-geography-game/_expo/static/js/web/index-84b462a2e8baa40b2087281ed9af3c02.js" defer></script>
+  <script src="/food-geography-game/_expo/static/js/web/index-d145e9d1cf83edf7b3b716dd2b911673.js" defer></script>
 </body>
 </html>
