@@ -1,8 +1,8 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "b11f3b7fb7f6";
-const GAME = "/food-geography-game/_expo/static/js/web/index-e40c52d1173d4d29c1ef37f4a1b195fb.js";
+const VERSION = "5ba6053371fc";
+const GAME = "/food-geography-game/_expo/static/js/web/index-802d7249f38ab4d14f63e0a4febe643b.js";
 const FILES = [
   "./assets/assets/photos/jp-katsu-curry.d6ac5b29493920ec7c81d612c86cf852.jpg",
   "./assets/assets/photos/jp-ramen.c14d033ceddfa5ec2f3eccaa8eae2386.jpg",
@@ -12,7 +12,7 @@ const FILES = [
   "./assets/assets/sounds/lid-thud.bccf4215222205b365eabf8299dea996.wav",
   "./assets/assets/sounds/plop.6a33dae0f37cda329e6cf72576487476.wav",
   "./assets/node_modules/@expo-google-fonts/bodoni-moda/500Medium/BodoniModa_500Medium.4e909287a871b0ce4c3ba10cc87db20b.ttf",
-  "./assets/node_modules/@expo-google-fonts/caprasimo/400Regular/Caprasimo_400Regular.54cc2fb9aeecccedde96c183678cbdd8.ttf",
+  "./assets/node_modules/@expo-google-fonts/dynapuff/700Bold/DynaPuff_700Bold.cfaae8a849848b05ecbf14b22d88555a.ttf",
   "./assets/node_modules/@expo-google-fonts/jost/400Regular/Jost_400Regular.3ccf189874e82464a4233d9dccd41c97.ttf",
   "./assets/node_modules/@expo-google-fonts/jost/600SemiBold/Jost_600SemiBold.50dcc642bc107b54d474ab83800ac187.ttf",
   "./assets/node_modules/@expo-google-fonts/nunito-sans/400Regular/NunitoSans_400Regular.9a446df4acd337a0803b98608aab1e66.ttf",
@@ -20,7 +20,7 @@ const FILES = [
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json",
-  "./_expo/static/js/web/index-e40c52d1173d4d29c1ef37f4a1b195fb.js"
+  "./_expo/static/js/web/index-802d7249f38ab4d14f63e0a4febe643b.js"
 ];
 const PAGE = './index.html';
 const CACHE = PREFIX + VERSION;
