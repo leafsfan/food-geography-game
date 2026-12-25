@@ -1,8 +1,8 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "fc3b24030c9f";
-const GAME = "/food-geography-game/_expo/static/js/web/index-ab36542382ef1db9753af34f2f503c24.js";
+const VERSION = "5c005b16a12c";
+const GAME = "/food-geography-game/_expo/static/js/web/index-bcd67696abec48b2345921464efff9d1.js";
 const FILES = [
   "./assets/assets/photos/au-lamingtons.b68169ea2d1a84a48df24e5b86f45891.jpg",
   "./assets/assets/photos/au-meat-pie.2cb7c35ba7666728f4c0f7a6138a9d7f.jpg",
@@ -30,11 +30,15 @@ const FILES = [
   "./assets/assets/photos/jp-katsu-curry.d6ac5b29493920ec7c81d612c86cf852.jpg",
   "./assets/assets/photos/jp-ramen.c14d033ceddfa5ec2f3eccaa8eae2386.jpg",
   "./assets/assets/photos/jp-sushi-rolls.787b37172ed1658d4817668161af2ec4.jpg",
+  "./assets/assets/photos/lb-kibbeh.87e1a7fb4a43a07b9fb59056a2358006.jpg",
+  "./assets/assets/photos/lb-tabbouleh.69e267dcb6a921388e40d63e342dd113.jpg",
   "./assets/assets/photos/ma-chicken-tagine.696ce66905b54feaf12e6b90b7675e30.jpg",
   "./assets/assets/photos/ma-couscous-with-seven-vegetables.bf893c2a4d9b65c450fa917b876233a0.jpg",
   "./assets/assets/photos/mx-enchiladas.0819b2dc1cbed518dce26359171fab25.jpg",
   "./assets/assets/photos/mx-mole-poblano.20dd17cce1dd31a1073ad713220a13fc.jpg",
   "./assets/assets/photos/mx-tacos.120dd7b842b922782419edf2ec36682b.jpg",
+  "./assets/assets/photos/pe-aji-de-gallina.9c4f3f71f09917995936e5fcc89994e9.jpg",
+  "./assets/assets/photos/pe-lomo-saltado.90d35ae88148a4619721f9b32bbe975a.jpg",
   "./assets/assets/photos/th-green-curry.ea630c8b0a4a9b685282d02e74112bb4.jpg",
   "./assets/assets/photos/th-pad-thai.038317e28599a3c5999059466040dc52.jpg",
   "./assets/assets/photos/th-tom-yum-soup.3daff20b4cc632b198fd72db537aa529.jpg",
@@ -43,6 +47,7 @@ const FILES = [
   "./assets/assets/photos/us-gumbo.322997fb96bfb4a128d125b193809bf6.jpg",
   "./assets/assets/photos/us-hamburger.9424b55c993a6d4be63d8a865cdf5ceb.jpg",
   "./assets/assets/photos/us-mac-and-cheese.3a66362191a58fdf677c89aa0c920d29.jpg",
+  "./assets/assets/photos/za-bobotie.ae9d736dabef7f3f9dc92e0de3d62cbf.jpg",
   "./assets/assets/sounds/drum-roll.e0552de189f3216c98dc46d8f3e54fa6.wav",
   "./assets/assets/sounds/fanfare.26faef67f350e808cb091a467bf84fe9.wav",
   "./assets/assets/sounds/lid-thud.bccf4215222205b365eabf8299dea996.wav",
@@ -56,7 +61,7 @@ const FILES = [
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json",
-  "./_expo/static/js/web/index-ab36542382ef1db9753af34f2f503c24.js"
+  "./_expo/static/js/web/index-bcd67696abec48b2345921464efff9d1.js"
 ];
 const PAGE = './index.html';
 const CACHE = PREFIX + VERSION;
