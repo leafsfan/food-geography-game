@@ -1,8 +1,8 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "982e8652cc82";
-const GAME = "/food-geography-game/_expo/static/js/web/index-d0884d9c635c52f726e8505f30b5bbc3.js";
+const VERSION = "59adf3f0e80e";
+const GAME = "/food-geography-game/_expo/static/js/web/index-7d3f7b97dd723fea4613ca6cf9270c00.js";
 const FILES = [
   "./assets/assets/photos/jp-katsu-curry.d6ac5b29493920ec7c81d612c86cf852.jpg",
   "./assets/assets/photos/jp-ramen.c14d033ceddfa5ec2f3eccaa8eae2386.jpg",
@@ -20,7 +20,7 @@ const FILES = [
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json",
-  "./_expo/static/js/web/index-d0884d9c635c52f726e8505f30b5bbc3.js"
+  "./_expo/static/js/web/index-7d3f7b97dd723fea4613ca6cf9270c00.js"
 ];
 const PAGE = './index.html';
 const CACHE = PREFIX + VERSION;
