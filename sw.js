@@ -1,12 +1,18 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "4e17bb22e14d";
-const GAME = "/food-geography-game/_expo/static/js/web/index-44459ab4ede693cdb1f0aea7e846013b.js";
+const VERSION = "fc3b24030c9f";
+const GAME = "/food-geography-game/_expo/static/js/web/index-ab36542382ef1db9753af34f2f503c24.js";
 const FILES = [
+  "./assets/assets/photos/au-lamingtons.b68169ea2d1a84a48df24e5b86f45891.jpg",
+  "./assets/assets/photos/au-meat-pie.2cb7c35ba7666728f4c0f7a6138a9d7f.jpg",
+  "./assets/assets/photos/br-feijoada.635b0e31f32ce53492ab76a1f7bc9564.jpg",
+  "./assets/assets/photos/br-pao-de-queijo.cfc2fb9adad66f7b9df63ce5f1f79d86.jpg",
   "./assets/assets/photos/cn-dumplings.fcab071074e56c7066a6eac44245a1e1.jpg",
   "./assets/assets/photos/cn-egg-fried-rice.7c50b102ed43b61240074bfba8582e76.jpg",
   "./assets/assets/photos/cn-mapo-tofu.39ffb721a9da023969e2d28fea665145.jpg",
+  "./assets/assets/photos/de-kasespatzle.715ede731a48c5ebfa7e59fb2e4f69bc.jpg",
+  "./assets/assets/photos/de-sauerbraten.59869338efe3a96f4cf71736faed17ed.jpg",
   "./assets/assets/photos/es-paella.b86f3768b1568773523ded758f05d558.jpg",
   "./assets/assets/photos/es-tortilla-espanola.29554ddb0abd510735857c39621e09c0.jpg",
   "./assets/assets/photos/fr-beef-bourguignon.3e5c950b736093fdcf27755662e189d0.jpg",
@@ -24,12 +30,16 @@ const FILES = [
   "./assets/assets/photos/jp-katsu-curry.d6ac5b29493920ec7c81d612c86cf852.jpg",
   "./assets/assets/photos/jp-ramen.c14d033ceddfa5ec2f3eccaa8eae2386.jpg",
   "./assets/assets/photos/jp-sushi-rolls.787b37172ed1658d4817668161af2ec4.jpg",
+  "./assets/assets/photos/ma-chicken-tagine.696ce66905b54feaf12e6b90b7675e30.jpg",
+  "./assets/assets/photos/ma-couscous-with-seven-vegetables.bf893c2a4d9b65c450fa917b876233a0.jpg",
   "./assets/assets/photos/mx-enchiladas.0819b2dc1cbed518dce26359171fab25.jpg",
   "./assets/assets/photos/mx-mole-poblano.20dd17cce1dd31a1073ad713220a13fc.jpg",
   "./assets/assets/photos/mx-tacos.120dd7b842b922782419edf2ec36682b.jpg",
   "./assets/assets/photos/th-green-curry.ea630c8b0a4a9b685282d02e74112bb4.jpg",
   "./assets/assets/photos/th-pad-thai.038317e28599a3c5999059466040dc52.jpg",
   "./assets/assets/photos/th-tom-yum-soup.3daff20b4cc632b198fd72db537aa529.jpg",
+  "./assets/assets/photos/tr-kofte.347cecf2266c1299aeaeacd55cc9e64a.jpg",
+  "./assets/assets/photos/tr-manti.6bd869f361a8b4038dc89a7377ea8867.jpg",
   "./assets/assets/photos/us-gumbo.322997fb96bfb4a128d125b193809bf6.jpg",
   "./assets/assets/photos/us-hamburger.9424b55c993a6d4be63d8a865cdf5ceb.jpg",
   "./assets/assets/photos/us-mac-and-cheese.3a66362191a58fdf677c89aa0c920d29.jpg",
@@ -46,7 +56,7 @@ const FILES = [
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json",
-  "./_expo/static/js/web/index-44459ab4ede693cdb1f0aea7e846013b.js"
+  "./_expo/static/js/web/index-ab36542382ef1db9753af34f2f503c24.js"
 ];
 const PAGE = './index.html';
 const CACHE = PREFIX + VERSION;
