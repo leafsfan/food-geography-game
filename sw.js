@@ -1,12 +1,17 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "265645b87abc";
-const GAME = "/food-geography-game/_expo/static/js/web/index-3ad63dab4747ffc4f2e122a01c26f236.js";
+const VERSION = "4e17bb22e14d";
+const GAME = "/food-geography-game/_expo/static/js/web/index-44459ab4ede693cdb1f0aea7e846013b.js";
 const FILES = [
   "./assets/assets/photos/cn-dumplings.fcab071074e56c7066a6eac44245a1e1.jpg",
   "./assets/assets/photos/cn-egg-fried-rice.7c50b102ed43b61240074bfba8582e76.jpg",
   "./assets/assets/photos/cn-mapo-tofu.39ffb721a9da023969e2d28fea665145.jpg",
+  "./assets/assets/photos/es-paella.b86f3768b1568773523ded758f05d558.jpg",
+  "./assets/assets/photos/es-tortilla-espanola.29554ddb0abd510735857c39621e09c0.jpg",
+  "./assets/assets/photos/fr-beef-bourguignon.3e5c950b736093fdcf27755662e189d0.jpg",
+  "./assets/assets/photos/fr-crepes.eaf31e23b574e53a81bd5406e974a2d7.jpg",
+  "./assets/assets/photos/fr-ratatouille.430ab2b56732adec99d691c952bd7360.jpg",
   "./assets/assets/photos/gb-eng-fish-and-chips.f5a18f1d0f21c3acdb9c92a6a0258c57.jpg",
   "./assets/assets/photos/gb-eng-shepherds-pie.2c0dc87d126202fc7ce5000ef95f2de9.jpg",
   "./assets/assets/photos/in-biryani.80d84b70b05adcf98fe8e502a113f6cd.jpg",
@@ -15,12 +20,19 @@ const FILES = [
   "./assets/assets/photos/it-lasagne.4a96da7d3c2bfb51df2e4ffb637aca43.jpg",
   "./assets/assets/photos/it-risotto-alla-milanese.51b1c849d2c45d0f69897a7363a08324.jpg",
   "./assets/assets/photos/it-spaghetti-with-tomato-sauce.6325847b5d31d0c7c7db12d176e40562.jpg",
+  "./assets/assets/photos/jm-jerk-chicken.5d94c7a3f37987c3b1afa3e29fb91a94.jpg",
   "./assets/assets/photos/jp-katsu-curry.d6ac5b29493920ec7c81d612c86cf852.jpg",
   "./assets/assets/photos/jp-ramen.c14d033ceddfa5ec2f3eccaa8eae2386.jpg",
   "./assets/assets/photos/jp-sushi-rolls.787b37172ed1658d4817668161af2ec4.jpg",
   "./assets/assets/photos/mx-enchiladas.0819b2dc1cbed518dce26359171fab25.jpg",
   "./assets/assets/photos/mx-mole-poblano.20dd17cce1dd31a1073ad713220a13fc.jpg",
   "./assets/assets/photos/mx-tacos.120dd7b842b922782419edf2ec36682b.jpg",
+  "./assets/assets/photos/th-green-curry.ea630c8b0a4a9b685282d02e74112bb4.jpg",
+  "./assets/assets/photos/th-pad-thai.038317e28599a3c5999059466040dc52.jpg",
+  "./assets/assets/photos/th-tom-yum-soup.3daff20b4cc632b198fd72db537aa529.jpg",
+  "./assets/assets/photos/us-gumbo.322997fb96bfb4a128d125b193809bf6.jpg",
+  "./assets/assets/photos/us-hamburger.9424b55c993a6d4be63d8a865cdf5ceb.jpg",
+  "./assets/assets/photos/us-mac-and-cheese.3a66362191a58fdf677c89aa0c920d29.jpg",
   "./assets/assets/sounds/drum-roll.e0552de189f3216c98dc46d8f3e54fa6.wav",
   "./assets/assets/sounds/fanfare.26faef67f350e808cb091a467bf84fe9.wav",
   "./assets/assets/sounds/lid-thud.bccf4215222205b365eabf8299dea996.wav",
@@ -34,7 +46,7 @@ const FILES = [
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json",
-  "./_expo/static/js/web/index-3ad63dab4747ffc4f2e122a01c26f236.js"
+  "./_expo/static/js/web/index-44459ab4ede693cdb1f0aea7e846013b.js"
 ];
 const PAGE = './index.html';
 const CACHE = PREFIX + VERSION;
