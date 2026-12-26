@@ -1,8 +1,8 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "5c005b16a12c";
-const GAME = "/food-geography-game/_expo/static/js/web/index-bcd67696abec48b2345921464efff9d1.js";
+const VERSION = "ee4754e8317b";
+const GAME = "/food-geography-game/_expo/static/js/web/index-e17b07128ee36dd109b31ba53cdfa0af.js";
 const FILES = [
   "./assets/assets/photos/au-lamingtons.b68169ea2d1a84a48df24e5b86f45891.jpg",
   "./assets/assets/photos/au-meat-pie.2cb7c35ba7666728f4c0f7a6138a9d7f.jpg",
@@ -15,6 +15,7 @@ const FILES = [
   "./assets/assets/photos/de-sauerbraten.59869338efe3a96f4cf71736faed17ed.jpg",
   "./assets/assets/photos/es-paella.b86f3768b1568773523ded758f05d558.jpg",
   "./assets/assets/photos/es-tortilla-espanola.29554ddb0abd510735857c39621e09c0.jpg",
+  "./assets/assets/photos/et-doro-wat-with-injera.49b2efd0d2889be2fed77b85fd301f9c.jpg",
   "./assets/assets/photos/fr-beef-bourguignon.3e5c950b736093fdcf27755662e189d0.jpg",
   "./assets/assets/photos/fr-crepes.eaf31e23b574e53a81bd5406e974a2d7.jpg",
   "./assets/assets/photos/fr-ratatouille.430ab2b56732adec99d691c952bd7360.jpg",
@@ -61,7 +62,7 @@ const FILES = [
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json",
-  "./_expo/static/js/web/index-bcd67696abec48b2345921464efff9d1.js"
+  "./_expo/static/js/web/index-e17b07128ee36dd109b31ba53cdfa0af.js"
 ];
 const PAGE = './index.html';
 const CACHE = PREFIX + VERSION;
